@@ -28,13 +28,13 @@
 5	sammā	sammā	ADV	_	_	6	compound:kd	_	_
 6	sambuddhassa	sambuddha	NOUN	_	Case=Gen|Gender=Masc|Number=Sing	1	appos	_	_
 7-9	vīsativassasahassāni	_	_	_	_	_	_	_	_
-7	vīsati	vīsati	NUM	_	NumType=Card	8	compound:dg	_	_
+7	vīsati	vīsati	NUM	_	NumType=Card	9	compound:dg	_	_
 8	vassa	vassa	NOUN	_	_	9	compound:tp	_	_
 9	sahassāni	sahassa	NOUN	_	Case=Nom|Gender=Neut|Number=Plur|NumType=Card	0	root	_	_
 10-11	āyuppamāṇaṃ	_	_	_	_	_	_	_	_
 10	āyu	āyu	NOUN	_	_	11	compound:tp	_	_
-11	pamāṇaṃ	pamāṇa	NOUN	_	Case=Nom|Gender=Neut|Number=Sing	9	nsubj	_	_
-12	ahosi	bhavati	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	9	cop	_	_
+11	ppamāṇaṃ	pamāṇa	NOUN	_	Case=Nom|Gender=Neut|Number=Sing	9	nsubj	_	_
+12	ahosi	bhavati	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	9	cop	_	_
 
 # sent_id = dn14:1.6.1
 # gretil_sent_id = dn14_6_1
@@ -151,7 +151,7 @@
 10-11	āyuppamāṇaṃ	_	_	_	_	_	_	_	_
 10	āyu	āyu	NOUN	_	_	11	compound:tp	_	_
 11	pamāṇaṃ	pamāṇa	NOUN	_	Case=Nom|Gender=Neut|Number=Sing	9	nsubj	_	_
-12	ahosi	bhavati	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	9	cop	_	_
+12	ahosi	bhavati	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	9	cop	_	_
 
 # sent_id = dn14:1.7.2
 # gretil_sent_id = dn14_7_2
@@ -164,13 +164,13 @@
 5	sammā	sammā	ADV	_	_	6	compound:kd	_	_
 6	sambuddhassa	sambuddha	NOUN	_	Case=Gen|Gender=Masc|Number=Sing	1	appos	_	_
 7-9	sattativassasahassāni	_	_	_	_	_	_	_	_
-7	sattati	sattati	NUM	_	NumType=Card	8	compound:dg	_	_
+7	sattati	sattati	NUM	_	NumType=Card	9	compound:dg	_	_
 8	vassa	vassa	NOUN	_	_	9	compound:tp	_	_
 9	sahassāni	sahassa	NOUN	_	Case=Nom|Gender=Neut|Number=Plur|NumType=Card	0	root	_	_
 10-11	āyuppamāṇaṃ	_	_	_	_	_	_	_	_
 10	āyu	āyu	NOUN	_	_	11	compound:tp	_	_
 11	pamāṇaṃ	pamāṇa	NOUN	_	Case=Nom|Gender=Neut|Number=Sing	9	nsubj	_	_
-12	ahosi	bhavati	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	9	cop	_	_
+12	ahosi	bhavati	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	9	cop	_	_
 
 # sent_id = dn14:1.7.3
 # gretil_sent_id = dn14_7_3
@@ -183,18 +183,18 @@
 5	sammā	sammā	ADV	_	_	6	compound:kd	_	_
 6	sambuddhassa	sambuddha	NOUN	_	Case=Gen|Gender=Masc|Number=Sing	1	appos	_	_
 7-9	saṭṭhivassasahassāni	_	_	_	_	_	_	_	_
-7	saṭṭhi	saṭṭhi	NUM	_	NumType=Card	8	compound:dg	_	_
+7	saṭṭhi	saṭṭhi	NUM	_	NumType=Card	9	compound:dg	_	_
 8	vassa	vassa	NOUN	_	_	9	compound:tp	_	_
 9	sahassāni	sahassa	NOUN	_	Case=Nom|Gender=Neut|Number=Plur|NumType=Card	0	root	_	_
 10-11	āyuppamāṇaṃ	_	_	_	_	_	_	_	_
 10	āyu	āyu	NOUN	_	_	11	compound:tp	_	_
 11	pamāṇaṃ	pamāṇa	NOUN	_	Case=Nom|Gender=Neut|Number=Sing	9	nsubj	_	_
-12	ahosi	bhavati	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	9	cop	_	_
+12	ahosi	bhavati	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	9	cop	_	_
 
 # sent_id = dn14:1.7.7_1
 # gretil_sent_id = dn14_7_7
 # text = Mayhaṃ bhikkhave etarahi appakaṃ āyuppamāṇaṃ parittaṃ lahukaṃ
-1	Mayhaṃ	ahaṃ	PRON	_	Case=Gen|Number=Sing|Person=1|PronType=Prs	6	nmod	_	_
+1	Mayhaṃ	ahaṃ	PRON	_	Case=Dat|Number=Sing|Person=1|PronType=Prs	4	obl	_	_
 2	bhikkhave	bhikkhu	NOUN	_	Case=Voc|Gender=Masc|Number=Plur	4	vocative	_	_
 3	etarahi	etarahi	ADV	_	_	4	advmod	_	_
 4	appakaṃ	appaka	ADJ	_	Case=Nom|Gender=Neut|Number=Sing	0	root	_	_
@@ -208,8 +208,8 @@
 # gretil_sent_id = dn14_7_8
 # text = Yo ciraṃ jīvati so vassasataṃ appaṃ vā bhiyyo
 1	Yo	yad	PRON	_	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	3	nsubj	_	_
-2	ciraṃ	ciraṃ	ADV	_	_	3	advmod	_	_
-3	jīvati	jīvati	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	acl	_	_
+2	ciraṃ	cira	ADV	_	_	3	advmod	_	_
+3	jīvati	jīvati	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	acl:relcl	_	_
 4	so	tad	PRON	_	Case=Nom|Gender=Masc|Number=Sing|PronType=Dem	0	root	_	_
 5-6	vassasataṃ	_	_	_	_	_	_	_	_
 5	vassa	vassa	NOUN	_	_	6	compound:tp	_	_
@@ -244,7 +244,7 @@
 6	sambuddho	sambuddha	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	1	appos	_	_
 7	puṇḍarīkassa	puṇḍarīka	NOUN	_	Case=Gen|Gender=Masc|Number=Sing	8	nmod	_	_
 8	mūle	mūla	NOUN	_	Case=Loc|Gender=Neut|Number=Sing	9	obl	_	_
-9	abhisambuddho	abhisambujjhati	VERB	_	Case=Nom|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+9	abhisambuddho	abhisambujjhati	VERB	_	Case=Nom|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	_
 
 # sent_id = dn14:1.8.3
 # gretil_sent_id = dn14_8_3
@@ -258,7 +258,7 @@
 6	sambuddho	sambuddha	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	1	appos	_	_
 7	sālassa	sāla	NOUN	_	Case=Gen|Gender=Masc|Number=Sing	8	nmod	_	_
 8	mūle	mūla	NOUN	_	Case=Loc|Gender=Neut|Number=Sing	9	obl	_	_
-9	abhisambuddho	abhisambujjhati	VERB	_	Case=Nom|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+9	abhisambuddho	abhisambujjhati	VERB	_	Case=Nom|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	_
 
 # sent_id = dn14:1.8.4
 # gretil_sent_id = dn14_8_4
@@ -272,7 +272,7 @@
 6	sambuddho	sambuddha	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	1	appos	_	_
 7	sirīsassa	sirīsa	NOUN	_	Case=Gen|Gender=Masc|Number=Sing	8	nmod	_	_
 8	mūle	mūla	NOUN	_	Case=Loc|Gender=Neut|Number=Sing	9	obl	_	_
-9	abhisambuddho	abhisambujjhati	VERB	_	Case=Nom|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+9	abhisambuddho	abhisambujjhati	VERB	_	Case=Nom|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	_
 
 # sent_id = dn14:1.8.5
 # gretil_sent_id = dn14_8_5
@@ -286,7 +286,7 @@
 6	sambuddho	sambuddha	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	1	appos	_	_
 7	udumbarassa	udumbara	NOUN	_	Case=Gen|Gender=Masc|Number=Sing	8	nmod	_	_
 8	mūle	mūla	NOUN	_	Case=Loc|Gender=Neut|Number=Sing	9	obl	_	_
-9	abhisambuddho	abhisambujjhati	VERB	_	Case=Nom|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+9	abhisambuddho	abhisambujjhati	VERB	_	Case=Nom|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	_
 
 # sent_id = dn14:1.8.6
 # gretil_sent_id = dn14_8_6
@@ -300,7 +300,7 @@
 6	sambuddho	sambuddha	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	1	appos	_	_
 7	nigrodhassa	nigrodha	NOUN	_	Case=Gen|Gender=Masc|Number=Sing	8	nmod	_	_
 8	mūle	mūla	NOUN	_	Case=Loc|Gender=Neut|Number=Sing	9	obl	_	_
-9	abhisambuddho	abhisambujjhati	VERB	_	Case=Nom|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+9	abhisambuddho	abhisambujjhati	VERB	_	Case=Nom|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	_
 
 # sent_id = dn14:1.8.7
 # gretil_sent_id = dn14_8_7
@@ -314,7 +314,7 @@
 6	sambuddho	sambuddha	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	1	appos	_	_
 7	assatthassa	assattha	NOUN	_	Case=Gen|Gender=Masc|Number=Sing	8	nmod	_	_
 8	mūle	mūla	NOUN	_	Case=Loc|Gender=Neut|Number=Sing	9	obl	_	_
-9	abhisambuddho	abhisambujjhati	VERB	_	Case=Nom|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+9	abhisambuddho	abhisambujjhati	VERB	_	Case=Nom|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	_
 
 # sent_id = dn14:1.9.1
 # gretil_sent_id = dn14_9_1
@@ -419,7 +419,7 @@
 5	sammā	sammā	ADV	_	_	6	compound:kd	_	_
 6	sambuddhassa	sambuddha	NOUN	_	Case=Dat|Gender=Masc|Number=Sing	1	appos	_	_
 7-8	bhiyyosuttaraṃ	_	_	_	_	_	_	_	_
-7	bhiyyosa	bhiyyosa	PROPN	_	_	8	compound:dv	_	_
+7	bhiyyos	bhiyyosa	PROPN	_	_	8	compound:dv	_	_
 8	uttaraṃ	uttara	PROPN	_	Case=Nom|Gender=Neut|Number=Sing	12	nsubj	_	_
 9	nāma	nāma	ADV	_	_	8	advmod	_	_
 10-11	sāvakayugaṃ	_	_	_	_	_	_	_	_
@@ -496,9 +496,9 @@
 3	sannipāto	sannipāta	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	9	nsubj	_	_
 4	ahosi	bhavati	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	9	cop	_	_
 5-9	aṭṭhasaṭṭhibhikkhusatasahassaṃ	_	_	_	_	_	_	_	_
-5	aṭṭha	aṭṭha	NUM	_	NumType=Card	6	compound:dv	_	_
+5	aṭṭha	aṭṭha	NUM	_	NumType=Card	6	compound:dg	_	_
 6	saṭṭhi	saṭṭhi	NUM	_	NumType=Card	7	compound:dg	_	_
-7	bhikkhu	bhikkhu	NOUN	_	_	8	compound:tp	_	_
+7	bhikkhu	bhikkhu	NOUN	_	_	9	compound:tp	_	_
 8	sata	sata	NUM	_	NumType=Card	9	compound:dg	_	_
 9	sahassaṃ	sahassa	NOUN	_	Case=Nom|Gender=Neut|Number=Sing|NumType=Card	0	root	_	_
 
@@ -512,7 +512,7 @@
 5-7	bhikkhusatasahassaṃ	_	_	_	_	_	_	_	_
 5	bhikkhu	bhikkhu	NOUN	_	_	6	compound:tp	_	_
 6	sata	sata	NUM	_	NumType=Card	7	compound:dg	_	_
-7	sahassaṃ	sahassa	NOUN	_	Case=Nom|Gender=Neut|Number=Sing|NumType=Card	0	root	_	_
+7	sahassaṃ	sahassa	NUM	_	Case=Nom|Gender=Neut|Number=Sing|NumType=Card	0	root	_	_
 
 # sent_id = dn14:1.10.1_4
 # gretil_sent_id = dn14_10_4
@@ -524,7 +524,7 @@
 5-7	asītibhikkhusahassāni	_	_	_	_	_	_	_	_
 5	asīti	asīti	NUM	_	NumType=Card	6	compound:dg	_	_
 6	bhikkhu	bhikkhu	NOUN	_	_	7	compound:tp	_	_
-7	sahassāni	sahassa	NOUN	_	Case=Nom|Gender=Neut|Number=Plur|NumType=Card	0	root	_	_
+7	sahassāni	sahassa	NUM	_	Case=Nom|Gender=Neut|Number=Plur|NumType=Card	0	root	_	_
 
 # sent_id = dn14:1.10.1_5
 # gretil_sent_id = dn14_10_5
@@ -541,11 +541,11 @@
 9	sāvakānaṃ	sāvaka	NOUN	_	Case=Gen|Gender=Masc|Number=Plur	10	nmod	_	_
 10	sannipātā	sannipāta	NOUN	_	Case=Nom|Gender=Masc|Number=Plur	11	nsubj	_	_
 11	ahesuṃ	bhavati	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
-12	sabbesaṃ	sabba	DET	_	Case=Gen|Gender=Masc|Number=Plur	15	det	_	SpaceAfter=No
+12	sabbesaṃ	sabba	DET	_	Case=Gen|Gender=Masc|Number=Plur|PronType=Tot	15	det	_	SpaceAfter=No
 13	yeva	eva	PART	_	_	12	discourse	_	_
 14-15	khīṇāsavānaṃ	_	_	_	_	_	_	_	_
 14	khīṇa	khīyati	VERB	_	Tense=Past|VerbForm=Part	15	compound:bv	_	_
-15	āsavānaṃ	āsava	NOUN	_	Case=Gen|Gender=Masc|Number=Plur	9	appos	_	_
+15	āsavānaṃ	āsava	NOUN	_	Case=Gen|Gender=Masc|Number=Plur	9	nmod	_	_
 
 # sent_id = dn14:1.10.2_1
 # gretil_sent_id = dn14_10_6
@@ -572,7 +572,7 @@
 5-7	bhikkhusatasahassaṃ	_	_	_	_	_	_	_	_
 5	bhikkhu	bhikkhu	NOUN	_	_	6	compound:tp	_	_
 6	sata	sata	NUM	_	NumType=Card	7	compound:dg	_	_
-7	sahassaṃ	sahassa	NOUN	_	Case=Nom|Gender=Neut|Number=Sing|NumType=Card	0	root	_	_
+7	sahassaṃ	sahassa	NUM	_	Case=Nom|Gender=Neut|Number=Sing|NumType=Card	0	root	_	_
 
 # sent_id = dn14:1.10.2_3
 # gretil_sent_id = dn14_10_8
@@ -584,7 +584,7 @@
 5-7	asītibhikkhusahassāni	_	_	_	_	_	_	_	_
 5	asīti	asīti	NUM	_	NumType=Card	6	compound:dg	_	_
 6	bhikkhu	bhikkhu	NOUN	_	_	7	compound:tp	_	_
-7	sahassāni	sahassa	NOUN	_	Case=Nom|Gender=Neut|Number=Plur|NumType=Card	0	root	_	_
+7	sahassāni	sahassa	NUM	_	Case=Nom|Gender=Neut|Number=Plur|NumType=Card	0	root	_	_
 
 # sent_id = dn14:1.10.2_4
 # gretil_sent_id = dn14_10_9
@@ -596,7 +596,7 @@
 5-7	sattatibhikkhusahassāni	_	_	_	_	_	_	_	_
 5	sattati	sattati	NUM	_	NumType=Card	6	compound:dg	_	_
 6	bhikkhu	bhikkhu	NOUN	_	_	7	compound:tp	_	_
-7	sahassāni	sahassa	NOUN	_	Case=Nom|Gender=Neut|Number=Plur|NumType=Card	0	root	_	_
+7	sahassāni	sahassa	NUM	_	Case=Nom|Gender=Neut|Number=Plur|NumType=Card	0	root	_	_
 
 # sent_id = dn14:1.10.2_5
 # gretil_sent_id = dn14_10_10
@@ -613,7 +613,7 @@
 9	sāvakānaṃ	sāvaka	NOUN	_	Case=Gen|Gender=Masc|Number=Plur	10	nmod	_	_
 10	sannipātā	sannipāta	NOUN	_	Case=Nom|Gender=Masc|Number=Plur	11	nsubj	_	_
 11	ahesuṃ	bhavati	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
-12	sabbesaṃ	sabba	DET	_	Case=Gen|Gender=Masc|Number=Plur	15	det	_	SpaceAfter=No
+12	sabbesaṃ	sabba	DET	_	Case=Gen|Gender=Masc|Number=Plur|PronType=Tot	15	det	_	SpaceAfter=No
 13	yeva	eva	PART	_	_	12	discourse	_	_
 14-15	khīṇāsavānaṃ	_	_	_	_	_	_	_	_
 14	khīṇa	khīyati	VERB	_	Tense=Past|VerbForm=Part	15	compound:bv	_	_
@@ -674,8 +674,9 @@
 12	loke	loka	NOUN	_	Case=Loc|Gender=Masc|Number=Sing	13	obl	_	_
 13	udapādi	uppajjati	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	5	acl	_	_
 
-# sent_id = dn14:1.16.2
-# text = Vipassī bhikkhave bhagavā arahaṃ sammāsambuddho khattiyo jātiyā ahosi khattiyakule udapādi
+# sent_id = dn14:1.16.2_1
+# gretil_sent_id = dn14_16_2
+# text = Vipassī bhikkhave bhagavā arahaṃ sammāsambuddho khattiyo jātiyā ahosi
 1	Vipassī	vipassin	PROPN	_	Case=Nom|Gender=Masc|Number=Sing	7	nsubj	_	_
 2	bhikkhave	bhikkhu	NOUN	_	Case=Voc|Gender=Masc|Number=Plur	7	vocative	_	_
 3	bhagavā	bhagavant	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	1	appos	_	_
@@ -686,10 +687,14 @@
 7	khattiyo	khattiya	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	0	root	_	_
 8	jātiyā	jāti	NOUN	_	Case=Ins|Gender=Fem|Number=Sing	7	obl	_	_
 9	ahosi	bhavati	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	7	cop	_	_
-10-11	khattiyakule	_	_	_	_	_	_	_	_
-10	khattiya	khattiya	NOUN	_	_	11	compound:tp	_	_
-11	kule	kula	NOUN	_	Case=Loc|Gender=Neut|Number=Sing	12	obl	_	_
-12	udapādi	uppajjati	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	7	conj	_	_
+
+# sent_id = dn14:1.16.2_2
+# gretil_sent_id = dn14_16_3
+# text = Khattiyakule udapādi
+1-2	Khattiyakule	_	_	_	_	_	_	_	_
+1	khattiya	khattiya	NOUN	_	_	2	compound:tp	_	_
+2	kule	kula	NOUN	_	Case=Loc|Gender=Neut|Number=Sing	3	obl	_	_
+3	udapādi	uppajjati	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
 
 # sent_id = dn14:1.16.3
 # gretil_sent_id = dn14_16_4
