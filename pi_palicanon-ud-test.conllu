@@ -952,7 +952,7 @@
 6-8	sassamaṇabrāhmaṇiyā	_	_	_	_	_	_	_	_
 6	sa	sa	ADP	_	_	8	compound:bv	_	_
 7	ssamaṇa	samaṇa	NOUN	_	_	8	compound:dv	_	_
-8	brāhmaṇiyā	brāhmaṇī	NOUN	_	Case=Loc|Gender=Fem|Number=Sing	9	nmod	_	_
+8	brāhmaṇiyā	brāhmaṇa	NOUN	_	Case=Loc|Gender=Fem|Number=Sing	9	nmod	_	_
 9	pajāya	pajā	NOUN	_	Case=Loc|Gender=Fem|Number=Sing	3	conj	_	_
 10-12	sadevamanussāya	_	_	_	_	_	_	_	_
 10	sa	sa	ADP	_	_	12	compound:bv	_	_
@@ -987,12 +987,12 @@
 10	andha	andha	NOUN	_	_	11	compound:tp	_	_
 11	kāra	kāra	ADJ	_	_	12	compound:kd	_	_
 12	timisā	timisa	NOUN	_	Case=Nom|Gender=Neut|Number=Plur	5	nmod	_	_
-13	yattha	yattha	ADV	_	PronType=Rel	26	advmod	_	SpaceAfter=No
-14	p	api	PART	_	_	13	discourse	_	SpaceAfter=No
+13	yatth	yattha	ADV	_	PronType=Rel	26	advmod	_	SpaceAfter=No
+14	ap	api	PART	_	_	13	discourse	_	SpaceAfter=No
 15	ime	idaṃ	DET	_	Case=Nom|Gender=Masc|Number=Plur|PronType=Dem	17	det	_	_
 16-17	candimasūriyā	_	_	_	_	_	_	_	_
 16	candima	candimas	NOUN	_	_	17	compound:dv	_	_
-17	sūriyā	suriya	NOUN	_	Case=Nom|Gender=Masc|Number=Plur	26	nsubj	_	_
+17	sūriyā	sūriya	NOUN	_	Case=Nom|Gender=Masc|Number=Plur	26	nsubj	_	_
 18-20	evaṃmahiddhikā	_	_	_	_	_	_	_	_
 18	evaṃ	evaṃ	ADV	_	_	20	compound:kd	_	_
 19	mah	mahant	ADJ	_	_	20	compound:bv	_	_
