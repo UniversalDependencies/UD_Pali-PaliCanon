@@ -1286,7 +1286,7 @@
 1	Dhammatā	dhammatā	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	0	root	_	_
 2	esā	etad	PRON	_	Case=Nom|Gender=Fem|Number=Sing|PronType=Dem	1	nsubj	_	_
 3	bhikkhave	bhikkhu	NOUN	_	Case=Voc|Gender=Masc|Number=Plur	1	vocative	_	_
-4	yadā	yadā	ADV	_	_	8	advmod	_	_
+4	yadā	yadā	ADV	_	PronType=Rel	8	advmod	_	_
 5	bodhisatto	bodhisatta	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	8	nsubj	_	_
 6-7	mātukucchiṃ	_	_	_	_	_	_	_	_
 6	mātu	mātar	NOUN	_	_	7	compound:tp	_	_
@@ -1305,13 +1305,13 @@
 # sent_id = dn14:1.21.1_2
 # gretil_sent_id = dn14_23_2
 # text = Sukhinī bodhisattamātā hoti akilantakāyā
-1	Sukhinī	sukhinī	ADJ	_	Case=Nom|Gender=Fem|Number=Sing	0	root	_	_
+1	Sukhinī	sukhin	ADJ	_	Case=Nom|Gender=Fem|Number=Sing	0	root	_	_
 2-3	bodhisattamātā	_	_	_	_	_	_	_	_
 2	bodhisatta	bodhisatta	NOUN	_	_	3	compound:tp	_	_
 3	mātā	mātar	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	1	nsubj	_	_
 4	hoti	bhavati	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	cop	_	_
 5-7	akilantakāyā	_	_	_	_	_	_	_	_
-5	a	na	PART	_	Polarity=Neg	7	compound:na	_	_
+5	a	na	PART	_	Polarity=Neg	6	compound:na	_	_
 6	kilanta	kilamati	VERB	_	Tense=Past|VerbForm=Part|Voice=Pass	7	compound:kd	_	_
 7	kāyā	kāya	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	1	conj	_	_
 
@@ -1324,7 +1324,7 @@
 3	bodhisatta	bodhisatta	NOUN	_	_	4	compound:tp	_	_
 4	mātā	mātar	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	8	nsubj	_	_
 5-7	tirokucchigataṃ	_	_	_	_	_	_	_	_
-5	tiro	tiro	ADP	_	_	7	compound:kd	_	_
+5	tiro	tiro	ADP	_	_	6	compound:kd	_	_
 6	kucchi	kucchi	NOUN	_	_	7	compound:tp	_	_
 7	gataṃ	gacchati	VERB	_	Case=Acc|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass	1	acl	_	_
 8	passati	passati	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
