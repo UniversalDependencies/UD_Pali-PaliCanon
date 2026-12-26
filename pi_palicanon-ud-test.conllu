@@ -1349,7 +1349,7 @@
 6	subho	subha	ADJ	_	Case=Nom|Gender=Masc|Number=Sing	4	amod	_	_
 7	jātimā	jātimant	ADJ	_	Case=Nom|Gender=Masc|Number=Sing	4	amod	_	_
 8-9	aṭṭhaṃso	_	_	_	_	_	_	_	_
-8	aṭṭh	aṭṭha	NUM	_	NumType=Card	9	compound:dg	_	_
+8	aṭṭh	aṭṭha	NUM	_	NumType=Card	9	compound:bv	_	_
 9	aṃso	aṃsa	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	4	nmod	_	_
 10-12	suparikammakato	_	_	_	_	_	_	_	_
 10	su	su	ADV	_	_	12	compound:kd	_	_
